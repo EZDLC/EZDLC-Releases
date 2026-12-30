@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "ezdlc",
+  "version": "${version}",
+  "name": "EZDLC",
+  "description": "Telegram: @ez_dlc",
+  "authors": ["Murk", "kotl1nbtw"],
+  "contact": {},
+  "license": "MIT License",
+  "icon": "icon.png",
+  "environment": "client",
+  "accessWidener": "accesswidener",
+  "entrypoints": {
+    "preLaunch": [
+      "ezdlc.util.mods.config.wave.WaveCapesConfigOverride"
+    ],
+    "client": [
+      "ezdlc.Initialization"
+    ]
+  },
+  "mixins": [
+    "mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

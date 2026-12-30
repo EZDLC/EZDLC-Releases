@@ -1,0 +1,98 @@
+{
+  "account_switch": {
+    "sounds": [
+      "ezdlc:account_switch"
+    ]
+  },
+  "slider": {
+    "sounds": [
+      "ezdlc:slider"
+    ]
+  },
+
+  "amongus_kill": {
+    "sounds": [
+      "ezdlc:amongus_kill"
+    ]
+  },
+  "kolokolnia": {
+    "sounds": [
+      "ezdlc:kolokolnia"
+    ]
+  },
+  "bonk": {
+    "sounds": [
+      "ezdlc:bonk"
+    ]
+  },
+  "bubble": {
+    "sounds": [
+      "ezdlc:bubble"
+    ]
+  },
+  "moan1": {
+    "sounds": [
+      "ezdlc:moan1"
+    ]
+  },
+  "moan2": {
+    "sounds": [
+      "ezdlc:moan2"
+    ]
+  },
+  "moan3": {
+    "sounds": [
+      "ezdlc:moan3"
+    ]
+  },
+  "moan4": {
+    "sounds": [
+      "ezdlc:moan4"
+    ]
+  },
+  "nya": {
+    "sounds": [
+      "ezdlc:nya"
+    ]
+  },
+  "off": {
+    "sounds": [
+      "ezdlc:off"
+    ]
+  },
+  "on": {
+    "sounds": [
+      "ezdlc:on"
+    ]
+  },
+  "rust_headshot": {
+    "sounds": [
+      "ezdlc:rust_headshot"
+    ]
+  },
+  "crime": {
+    "sounds": [
+      "ezdlc:crime"
+    ]
+  },
+  "cs_headshot": {
+    "sounds": [
+      "ezdlc:cs_headshot"
+    ]
+  },
+  "metallic": {
+    "sounds": [
+      "ezdlc:metallic"
+    ]
+  },
+  "welcome": {
+    "sounds": [
+      "ezdlc:welcome"
+    ]
+  },
+  "denied": {
+    "sounds": [
+      "ezdlc:denied"
+    ]
+  }
+}

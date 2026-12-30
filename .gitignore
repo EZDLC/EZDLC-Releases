@@ -1,0 +1,19 @@
+.gradle/
+build/
+bin/
+out/
+vmp_natives/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+run/
+gradle.properties
+gradle.local.properties
+
+# Secrets — never commit (F1: leaked master keys were committed once)
+*.env
+.env*
+*PRIVATE*
+*_FOR_CLIENT_REBUILD.txt
+_attack_analysis/
