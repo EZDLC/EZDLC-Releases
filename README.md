@@ -69,15 +69,6 @@ chmod +x gradlew
 
 ---
 
-## Публикация релизов и исходников (CI)
-
-В `.github/workflows/release.yml` настроена автоматическая публикация при пуше в `main`:
-
-- **`[Update]`** в сообщении коммита — собирает `EZDLC.jar` и загружает его с `CHANGELOG.md` в `latest`-релиз на `EZDLC/EZDLC-Releases`.
-- **`[Source]`** в сообщении коммита — делает всё то же самое **плюс**:
-  - собирает чистый архив `EZDLC-sources.zip` (из tracked-файлов без `.github`, сборочного мусора и секретов) и прикрепляет его к релизу;
-  - пушит актуальный срез исходников и `docs/` в ветку `source` репозитория `EZDLC/EZDLC-Releases` (без утечки приватной истории коммитов).
-
 ## Контакты
 - Telegram: [@ez_dlc](https://t.me/ez_dlc)
 - Dev: [@murkjava](https://t.me/murkjava)
